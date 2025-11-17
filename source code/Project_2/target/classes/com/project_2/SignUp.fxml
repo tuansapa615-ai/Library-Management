@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>-->
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.project_2.SignUp_Controller">
+   <right>
+      <AnchorPane prefHeight="500.0" prefWidth="350.0" BorderPane.alignment="CENTER">
+         <children>
+            <TextField fx:id="su_username" layoutX="89.0" layoutY="155.0" promptText="User Name" style="-fx-background-color: transparent; -fx-border-color: #0598ff; -fx-border-width: 0px 0px 2px 0px;" AnchorPane.topAnchor="155.0" />
+            <PasswordField fx:id="su_password" layoutX="88.0" layoutY="231.0" promptText="Password" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #0598ff;" AnchorPane.topAnchor="205.0" />
+            <TextField fx:id="fullname" layoutX="89.0" layoutY="276.0" promptText="Full Name" style="-fx-background-color: transparent; -fx-border-color: #0598ff; -fx-border-width: 0px 0px 2px 0px;" AnchorPane.topAnchor="255.0" />
+            <TextField fx:id="email" layoutX="89.0" layoutY="333.0" promptText="E-mail" style="-fx-background-color: transparent; -fx-border-color: #0598ff; -fx-border-width: 0px 0px 2px 0px;" AnchorPane.topAnchor="305.0" />
+            <Label layoutX="88.0" layoutY="443.0" text="Have an account?">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <Hyperlink fx:id="su_btn_login" layoutX="190.0" layoutY="440.0" onAction="#handleLoginAction" text="Login">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Hyperlink>
+<!--            <FontAwesomeIconView glyphName="USER" layoutX="50.0" layoutY="199.0" size="20" />
+            <FontAwesomeIconView glyphName="KEY" layoutX="52.0" layoutY="257.0" size="20" />
+            <FontAwesomeIconView glyphName="USER" layoutX="55.0" layoutY="297.0" size="20" />
+            <FontAwesomeIconView glyphName="ENVELOPE" layoutX="48.0" layoutY="355.0" size="20" text="" />
+            <FontAwesomeIconView fill="#0598ff" glyphName="USERS" layoutX="145.0" layoutY="72.0" size="35" />-->
+            <Label layoutX="89.0" layoutY="95.0" text="Registation" textFill="#0598ff">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Label>
+            <Button fx:id="su_btn_regis" layoutX="112.0" layoutY="389.0" mnemonicParsing="false" onAction="#handleSignupAction" style="-fx-background-color: #0598ff;" text="Registation" textFill="WHITE" wrapText="true">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Button>
+            <ComboBox fx:id="role" layoutX="217.0" layoutY="26.0" prefHeight="26.0" prefWidth="100.0" promptText="Ownership" />
+         </children>
+      </AnchorPane>
+   </right>
+   <center>
+      <AnchorPane prefHeight="500.0" prefWidth="350.0" style="-fx-background-color: #0598ff;" BorderPane.alignment="CENTER">
+         <children>
+            <!--<FontAwesomeIconView fill="WHITE" glyphName="BOOK" layoutX="132.0" layoutY="219.0" selectionEnd="0" size="75" />-->
+            <Label layoutX="83.0" layoutY="308.0" text="Library Management" textFill="WHITE" AnchorPane.leftAnchor="84.0" AnchorPane.topAnchor="272.0">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="75.0" layoutY="190.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="75.0" AnchorPane.rightAnchor="75.0" AnchorPane.topAnchor="138.0">
+               <image>
+                  <Image url="@Images/Open_book_nae_02.svg.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>

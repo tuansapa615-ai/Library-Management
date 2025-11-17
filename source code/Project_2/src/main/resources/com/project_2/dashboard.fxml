@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.AreaChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="650.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.project_2.dashboard_Controller">
+   <children>
+      <AnchorPane layoutX="7.0" layoutY="14.0" prefHeight="144.0" prefWidth="843.0" style="-fx-background-color: #D3D3D3;" AnchorPane.bottomAnchor="498.0" AnchorPane.leftAnchor="3.0" AnchorPane.rightAnchor="3.0" AnchorPane.topAnchor="3.0">
+         <children>
+            <ImageView fitHeight="132.0" fitWidth="193.0" layoutX="584.0" layoutY="12.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="104.44137878417962" AnchorPane.topAnchor="12.0">
+               <image>
+                  <Image url="@Images/book.png" />
+               </image>
+            </ImageView>
+            <Label alignment="CENTER" contentDisplay="CENTER" layoutY="27.0" prefHeight="102.0" prefWidth="844.0" text="Dashboard" AnchorPane.bottomAnchor="15.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="15.0">
+               <font>
+                  <Font name="System Bold" size="40.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="Return_navbar" fitHeight="45.0" fitWidth="40.0" layoutX="795.0" layoutY="14.0" onMouseClicked="#handlereturn" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/quaylai.png" />
+               </image>
+            </ImageView>
+            <GridPane layoutX="21.0" layoutY="8.0" prefHeight="132.0" prefWidth="267.0" style="-fx-border-width: 1px; -fx-border-color: black; -fx-border-radius: 5px;">
+              <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="95.20001220703125" minWidth="10.0" prefWidth="56.800018310546875" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="1.7976931348623157E308" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Label alignment="CENTER_RIGHT" prefHeight="20.0" prefWidth="82.0" text="Library : ">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER_RIGHT" prefHeight="20.0" prefWidth="81.0" text="Hotline : " GridPane.rowIndex="2">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER_RIGHT" prefHeight="20.0" prefWidth="82.0" text="Address : " GridPane.rowIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="name_thuvien" text="Label" GridPane.columnIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="adress" text="Label" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="phone" text="Label" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="edit" mnemonicParsing="false" onAction="#edit" text="Edit" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="CENTER" />
+               </children>
+            </GridPane>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="7.0" layoutY="171.0" prefHeight="156.0" prefWidth="844.0" style="-fx-background-color: #D3D3D3;" AnchorPane.bottomAnchor="334.0" AnchorPane.leftAnchor="3.0" AnchorPane.rightAnchor="3.0" AnchorPane.topAnchor="160.0">
+         <children>
+            <ScrollPane prefHeight="183.0" prefWidth="844.0" style="-fx-background-color: #D3D3D3;" AnchorPane.bottomAnchor="-21.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <content>
+                  <AnchorPane prefHeight="185.0" prefWidth="965.0" style="-fx-background-color: #D3D3D3;">
+                     <children>
+                        <AnchorPane layoutX="23.0" layoutY="21.0" prefHeight="143.0" prefWidth="226.0" styleClass="nav-form" stylesheets="@../../style/products.css" AnchorPane.leftAnchor="497.0">
+                           <children>
+                              <Label layoutX="66.0" layoutY="107.0" text="Number of member" AnchorPane.bottomAnchor="15.0" AnchorPane.rightAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="dashboard_Member" alignment="CENTER_RIGHT" layoutX="56.0" layoutY="14.0" prefHeight="21.0" prefWidth="167.0" text="0" AnchorPane.bottomAnchor="107.19999999999999" AnchorPane.leftAnchor="56.00000000000003" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <ImageView fitHeight="48.0" fitWidth="56.0" layoutX="28.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="18.0" AnchorPane.topAnchor="25.0">
+                                 <image>
+                                    <Image url="@Images/MEMBER.png" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="260.0" layoutY="21.0" prefHeight="143.0" prefWidth="226.0" styleClass="nav-form" stylesheets="@../../style/products.css" AnchorPane.bottomAnchor="21.59999999" AnchorPane.leftAnchor="256.0" AnchorPane.topAnchor="21.0">
+                           <children>
+                              <Label layoutX="75.0" layoutY="107.0" text="to day income" AnchorPane.bottomAnchor="15.0" AnchorPane.rightAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="dashboard_Total_Day" alignment="CENTER_RIGHT" layoutX="56.0" layoutY="14.0" prefHeight="21.0" prefWidth="167.0" text="0.0" AnchorPane.bottomAnchor="107.2" AnchorPane.leftAnchor="56.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <ImageView fitHeight="48.0" fitWidth="56.0" layoutX="8.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="18.0" AnchorPane.topAnchor="25.0">
+                                 <image>
+                                    <Image url="@Images/DOLARR.png" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="501.0" layoutY="21.0" prefHeight="143.0" prefWidth="226.0" styleClass="nav-form" stylesheets="@../../style/products.css" AnchorPane.leftAnchor="15.0">
+                           <children>
+                              <Label layoutX="98.0" layoutY="107.0" text="total income" AnchorPane.bottomAnchor="15.0" AnchorPane.rightAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="dashboard_Total" alignment="CENTER_RIGHT" layoutX="56.0" layoutY="14.0" prefHeight="21.0" prefWidth="167.0" text="0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <ImageView fitHeight="48.0" fitWidth="56.0" layoutX="18.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="18.0">
+                                 <image>
+                                    <Image url="@Images/dolar.png" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="748.0" layoutY="21.0" prefHeight="143.0" prefWidth="226.0" styleClass="nav-form" stylesheets="@../../style/products.css" AnchorPane.bottomAnchor="21.400000000000006" AnchorPane.leftAnchor="738.0" AnchorPane.rightAnchor="15.0">
+                           <children>
+                              <Label layoutX="70.0" layoutY="107.0" text="number of books" AnchorPane.bottomAnchor="15.0" AnchorPane.rightAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="dashboard_totalbook" alignment="CENTER_RIGHT" layoutX="56.0" layoutY="14.0" prefHeight="21.0" prefWidth="167.0" text="0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="14.0">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <ImageView fitHeight="48.0" fitWidth="56.0" layoutX="22.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="18.0" AnchorPane.topAnchor="25.0">
+                                 <image>
+                                    <Image url="@Images/BOOKS.png" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </content>
+            </ScrollPane>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="3.0" layoutY="351.0" prefHeight="298.0" prefWidth="844.0" style="-fx-background-color: #D3D3D3;" AnchorPane.bottomAnchor="3.0" AnchorPane.topAnchor="347.2">
+         <children>
+            <AnchorPane prefHeight="365.6" prefWidth="844.0" styleClass="radius" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <AreaChart fx:id="dashboard_incomeChart" layoutY="-17.0" prefHeight="364.8" prefWidth="388.0" title="Income's Chart" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                     <xAxis>
+                        <CategoryAxis side="BOTTOM" />
+                     </xAxis>
+                     <yAxis>
+                        <NumberAxis side="LEFT" />
+                     </yAxis>
+                  </AreaChart>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
